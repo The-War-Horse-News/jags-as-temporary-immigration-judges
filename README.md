@@ -1,6 +1,6 @@
 # Trump Sent Military Lawyers to Immigration Courts. They’ve Ordered More Than 10,000 Deportations.
 
-This repository contains the code to re-create the data findings and visuals from The War Horse story, "Trump Sent Military Lawyers to Immigration Courts. They’ve Ordered More Than 10,000 Deportations."
+This repository contains the code to re-create the data findings and visuals from The War Horse story, ["Trump Sent Military Lawyers to Immigration Courts. They’ve Ordered More Than 10,000 Deportations."](https://thewarhorse.org/trump-military-lawyers-immigration-judges-deportations/)
 
 ## Data
 
@@ -84,7 +84,7 @@ Our analysis did not explore immigration judge’s subsequent decisions followin
 
 ### Factcheck document
 
-Our factcheck document reproduces each of the data findings in our story. Unless otherwise noted, we limited all downstream analysis to the period since October 2025, the month the Trump administration announced the first group of military attorneys detailed as temporary immigration judges identified in our research.
+Our [factcheck document](https://github.com/The-War-Horse-News/jags-as-temporary-immigration-judges/blob/main/analysis/factcheck_publish.md) reproduces each of the data findings in our story. Unless otherwise noted, we limited all downstream analysis to the period since October 2025, the month the Trump administration announced the first group of military attorneys detailed as temporary immigration judges identified in our research.
 
 ### Limitations and caveats
 
@@ -96,6 +96,6 @@ There are also [documented issues](https://storage.googleapis.com/pf-methodology
 
 ### License
 
-This repository is released under a [Creative Commons BY-NC 4.0 license](https://creativecommons.org/licenses/by-nc/4.0/). You can use it for noncommercial purposes if you attribute it to The War Horse and link to our reporting.
+This repository is released under a [Creative Commons BY-NC 4.0 license](https://creativecommons.org/licenses/by-nc/4.0/). You can use it for noncommercial purposes if you attribute it to The War Horse and [link to our reporting](https://thewarhorse.org/trump-military-lawyers-immigration-judges-deportations/).
 
 
