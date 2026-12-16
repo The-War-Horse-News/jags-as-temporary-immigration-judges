@@ -1,0 +1,11 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.rds
+.csv
+data-raw/
+data-output/
+.vscode
+.DS_Store
+.tmp/
